@@ -1,8 +1,8 @@
 # AWX in Action: Ansible Orchestration at Scale
 
-This repository contains the code snippets used in [AWX in Action: Ansible Orchestration at Scale](#todo).
+This repository contains the code snippets used in [AWX in Action: Ansible Orchestration at Scale](https://faun.dev/sensei/academy/awx-in-action-db5ec5-4bc6c8-1ff686-baad8d-8f633d-2/).
 
-[![AWX in Action: Ansible Orchestration at Scale](3D.png)](#todo)
+![AWX in Action: Ansible Orchestration at Scale](3D.png)
 
 ## Who This Guide Is For
 
